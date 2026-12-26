@@ -1,0 +1,11 @@
+{
+  "name": "privacy-cookie-audit-marketplace",
+  "owner": { "name": "kshnice7-hue" },
+  "plugins": [
+    {
+      "name": "privacy-cookie-audit",
+      "source": "./",
+      "description": "Privacy/cookie audit for any site: trackers, consent signals, cookie flags, policy links, fix plan."
+    }
+  ]
+}

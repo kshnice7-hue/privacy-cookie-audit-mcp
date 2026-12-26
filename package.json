@@ -1,0 +1,12 @@
+{
+  "name": "privacy-cookie-audit-mcp",
+  "version": "0.1.0",
+  "description": "Privacy & cookie audit MCP server + Claude Code plugin + CLI. Detect analytics/advertising/session-replay trackers, consent tools, cookie flags and missing policy links before launch. Zero dependencies, no API key.",
+  "bin": { "privacy-cookie-audit": "bin/privacy-cookie-audit.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src", "skills", ".claude-plugin", ".mcp.json", "glama.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/lib.test.js", "start": "node bin/privacy-cookie-audit.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "claude-code", "plugin", "privacy", "cookie", "gdpr", "consent", "tracker", "audit"],
+  "license": "MIT"
+}

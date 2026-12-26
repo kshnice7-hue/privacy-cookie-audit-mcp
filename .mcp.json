@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "privacy-cookie-audit": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/privacy-cookie-audit.js"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "privacy-cookie-audit",
+  "version": "0.1.0",
+  "description": "Audit a site's trackers, cookies, consent signals and policy links before launch: score, issues, fix plan, cookie classification, consent checklist.",
+  "author": { "name": "kshnice7-hue" },
+  "license": "MIT",
+  "keywords": ["mcp", "privacy", "cookie", "gdpr", "consent", "tracker", "audit"]
+}
